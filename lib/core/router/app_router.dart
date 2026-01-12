@@ -4,6 +4,7 @@ import '../../features/focus_level/presentation/screens/focus_level_screen.dart'
 import '../../features/theory/presentation/screens/theory_screen.dart';
 import '../../features/theory/presentation/screens/theory_module_screen.dart';
 import '../../features/session/presentation/screens/session_screen.dart';
+import '../../features/session/presentation/screens/session_list_screen.dart';
 
 /// Application router configuration using go_router.
 /// Defines all routes for the Gateway Experience app.
@@ -34,10 +35,18 @@ final appRouter = GoRouter(
       },
     ),
     GoRoute(
-      path: '/session/:sessionId',
+      path: '/sessions/:levelId',
       builder: (context, state) {
+        final levelId = state.pathParameters['levelId']!;
+        return SessionListScreen(levelId: levelId);
+      },
+    ),
+    GoRoute(
+      path: '/session/:levelId/:sessionId',
+      builder: (context, state) {
+        final levelId = state.pathParameters['levelId']!;
         final sessionId = state.pathParameters['sessionId']!;
-        return SessionScreen(sessionId: sessionId);
+        return SessionScreen(levelId: levelId, sessionId: sessionId);
       },
     ),
   ],

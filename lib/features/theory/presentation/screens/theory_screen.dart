@@ -72,6 +72,15 @@ class TheoryScreen extends StatelessWidget {
               },
             ),
           ),
+          // Start Sessions button
+          Padding(
+            padding: const EdgeInsets.all(16),
+            child: FilledButton.icon(
+              onPressed: () => context.go('/sessions/$levelId'),
+              icon: const Icon(Icons.headphones),
+              label: Text(l10n.startSession),
+            ),
+          ),
         ],
       ),
     );
