@@ -1,8 +1,11 @@
 {
   "@@locale": "en",
   "appTitle": "Gateway Experience",
-  "homeWelcome": "Begin Your Journey",
+  "homeWelcome": "Explore expanded states of consciousness through binaural beats and proven meditation techniques.",
+  "homeSubtitle": "Based on the Gateway Program",
   "homeStartButton": "Start Training",
+  "comingSoon": "Coming Soon",
+  "homeChooseLevel": "Choose Your Level",
   "focusLevelTitle": "Focus Levels",
   "focusLevel3": "Focus 3",
   "focusLevel3Desc": "Introduction to Hemi-Sync",
@@ -10,6 +13,10 @@
   "focusLevel10Desc": "Mind awake, body asleep",
   "focusLevel12": "Focus 12",
   "focusLevel12Desc": "Expanded awareness",
+  "focusLevel15": "Focus 15",
+  "focusLevel15Desc": "No Time",
+  "focusLevel21": "Focus 21",
+  "focusLevel21Desc": "Other Energy Systems",
   "theoryTitle": "Theory",
   "theoryFor": "Theory for Focus {levelId}",
   "@theoryFor": {
