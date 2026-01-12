@@ -67,7 +67,7 @@ Key deliverables:
 **Goal**: Vollständige Inhalte für Focus 3 — Einführung in Hemi-Sync und Grundtechniken
 **Depends on**: Phase 2, Phase 3
 **Research**: Unlikely (content based on CIA document)
-**Plans**: TBD
+**Plans**: 2
 
 Key deliverables:
 - Theorie: Einführung Hemi-Sync, Gehirnwellen-Synchronisation
@@ -124,7 +124,7 @@ Key deliverables:
 | 1. Foundation | 2/2 | Complete | 2026-01-12 |
 | 2. Audio Engine | 2/2 | Complete | 2026-01-12 |
 | 3. Content Architecture | 2/2 | Complete | 2026-01-12 |
-| 4. Focus 3 Content | 0/TBD | Not started | - |
+| 4. Focus 3 Content | 0/2 | Not started | - |
 | 5. Focus 10 Content | 0/TBD | Not started | - |
 | 6. Focus 12 Content | 0/TBD | Not started | - |
 | 7. Polish & Release | 0/TBD | Not started | - |
