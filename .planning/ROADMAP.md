@@ -41,7 +41,7 @@ Key deliverables:
 **Depends on**: Phase 1
 **Research**: Likely (specialized audio DSP)
 **Research topics**: Flutter audio libraries (just_audio, audioplayers), binaural beat generation algorithms, real-time audio synthesis in Dart
-**Plans**: TBD
+**Plans**: 2
 
 Key deliverables:
 - Audio-Service für Wiedergabe
@@ -122,7 +122,7 @@ Key deliverables:
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete | 2026-01-12 |
-| 2. Audio Engine | 0/TBD | Not started | - |
+| 2. Audio Engine | 1/2 | In progress | - |
 | 3. Content Architecture | 0/TBD | Not started | - |
 | 4. Focus 3 Content | 0/TBD | Not started | - |
 | 5. Focus 10 Content | 0/TBD | Not started | - |
