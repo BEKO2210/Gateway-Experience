@@ -128,6 +128,23 @@ class _FocusLevelCard extends StatelessWidget {
                                 .withValues(alpha: 0.7),
                           ),
                     ),
+                    if (isUnlocked) ...[
+                      const SizedBox(height: 8),
+                      ClipRRect(
+                        borderRadius: BorderRadius.circular(2),
+                        child: LinearProgressIndicator(
+                          value: progressionService.getLevelProgress(focusLevel),
+                          minHeight: 4,
+                          backgroundColor: Theme.of(context)
+                              .colorScheme
+                              .primaryContainer
+                              .withValues(alpha: 0.3),
+                          valueColor: AlwaysStoppedAnimation<Color>(
+                            Theme.of(context).colorScheme.primary,
+                          ),
+                        ),
+                      ),
+                    ],
                   ],
                 ),
               ),
