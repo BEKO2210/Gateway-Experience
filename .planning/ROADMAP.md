@@ -19,7 +19,7 @@ None
 - [x] **Phase 3: Content Architecture** - Datenmodelle, Focus-Level-Struktur, Progressionssystem
 - [x] **Phase 4: Focus 3 Content** - Theorie & Techniken für Focus 3 (Einführung)
 - [x] **Phase 5: Focus 10 Content** - Theorie & Techniken für Focus 10 (Mind awake, body asleep)
-- [ ] **Phase 6: Focus 12 Content** - Theorie & Techniken für Focus 12 (Erweiterte Wahrnehmung)
+- [x] **Phase 6: Focus 12 Content** - Theorie & Techniken für Focus 12 (Erweiterte Wahrnehmung)
 - [ ] **Phase 7: Polish & Release** - UI-Feinschliff, Offline-Validierung, Play Store Release
 
 ## Phase Details
@@ -126,5 +126,5 @@ Key deliverables:
 | 3. Content Architecture | 2/2 | Complete | 2026-01-12 |
 | 4. Focus 3 Content | 2/2 | Complete | 2026-01-12 |
 | 5. Focus 10 Content | 1/1 | Complete | 2026-01-12 |
-| 6. Focus 12 Content | 0/TBD | Not started | - |
+| 6. Focus 12 Content | 1/1 | Complete | 2026-01-12 |
 | 7. Polish & Release | 0/TBD | Not started | - |
