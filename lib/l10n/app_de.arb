@@ -31,5 +31,9 @@
   "sessionPaused": "Pausiert",
   "@sessionPaused": {
     "description": "Status when session is paused"
+  },
+  "levelLockedMessage": "Schließe das vorherige Level ab, um freizuschalten",
+  "@levelLockedMessage": {
+    "description": "Message shown when user taps a locked level"
   }
 }

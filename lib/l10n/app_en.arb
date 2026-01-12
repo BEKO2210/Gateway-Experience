@@ -45,5 +45,9 @@
   "sessionPaused": "Paused",
   "@sessionPaused": {
     "description": "Status when session is paused"
+  },
+  "levelLockedMessage": "Complete the previous level to unlock",
+  "@levelLockedMessage": {
+    "description": "Message shown when user taps a locked level"
   }
 }

@@ -81,4 +81,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get sessionPaused => 'Paused';
+
+  @override
+  String get levelLockedMessage => 'Complete the previous level to unlock';
 }

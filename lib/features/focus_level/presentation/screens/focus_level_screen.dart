@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import '../../../../l10n/generated/app_localizations.dart';
+import '../../../../core/models/models.dart';
+import '../../../../main.dart' show progressionService;
 
 /// Screen for selecting Focus levels (3, 10, 12).
 /// Displays cards for each level with navigation to theory.
@@ -19,58 +21,75 @@ class FocusLevelScreen extends StatelessWidget {
           onPressed: () => context.go('/'),
         ),
       ),
-      body: ListView(
-        padding: const EdgeInsets.all(16),
-        children: [
-          _FocusLevelCard(
-            level: 3,
-            title: l10n.focusLevel3,
-            description: l10n.focusLevel3Desc,
-            isUnlocked: true,
-            onTap: () => context.go('/theory/3'),
-          ),
-          const SizedBox(height: 16),
-          _FocusLevelCard(
-            level: 10,
-            title: l10n.focusLevel10,
-            description: l10n.focusLevel10Desc,
-            isUnlocked: false,
-            onTap: () => context.go('/theory/10'),
-          ),
-          const SizedBox(height: 16),
-          _FocusLevelCard(
-            level: 12,
-            title: l10n.focusLevel12,
-            description: l10n.focusLevel12Desc,
-            isUnlocked: false,
-            onTap: () => context.go('/theory/12'),
-          ),
-        ],
+      body: StreamBuilder<Set<FocusLevel>>(
+        stream: progressionService.unlockedLevels,
+        initialData: {FocusLevel.focus3}, // Focus 3 always unlocked
+        builder: (context, snapshot) {
+          final unlockedLevels = snapshot.data ?? {FocusLevel.focus3};
+
+          return ListView(
+            padding: const EdgeInsets.all(16),
+            children: [
+              _FocusLevelCard(
+                focusLevel: FocusLevel.focus3,
+                title: l10n.focusLevel3,
+                description: l10n.focusLevel3Desc,
+                isUnlocked: unlockedLevels.contains(FocusLevel.focus3),
+              ),
+              const SizedBox(height: 16),
+              _FocusLevelCard(
+                focusLevel: FocusLevel.focus10,
+                title: l10n.focusLevel10,
+                description: l10n.focusLevel10Desc,
+                isUnlocked: unlockedLevels.contains(FocusLevel.focus10),
+              ),
+              const SizedBox(height: 16),
+              _FocusLevelCard(
+                focusLevel: FocusLevel.focus12,
+                title: l10n.focusLevel12,
+                description: l10n.focusLevel12Desc,
+                isUnlocked: unlockedLevels.contains(FocusLevel.focus12),
+              ),
+            ],
+          );
+        },
       ),
     );
   }
 }
 
 class _FocusLevelCard extends StatelessWidget {
-  final int level;
+  final FocusLevel focusLevel;
   final String title;
   final String description;
   final bool isUnlocked;
-  final VoidCallback onTap;
 
   const _FocusLevelCard({
-    required this.level,
+    required this.focusLevel,
     required this.title,
     required this.description,
     required this.isUnlocked,
-    required this.onTap,
   });
+
+  void _handleTap(BuildContext context) {
+    if (isUnlocked) {
+      context.go('/theory/${focusLevel.levelNumber}');
+    } else {
+      final l10n = AppLocalizations.of(context)!;
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text(l10n.levelLockedMessage),
+          duration: const Duration(seconds: 2),
+        ),
+      );
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
     return Card(
       child: InkWell(
-        onTap: onTap,
+        onTap: () => _handleTap(context),
         borderRadius: BorderRadius.circular(16),
         child: Padding(
           padding: const EdgeInsets.all(20),
@@ -85,7 +104,7 @@ class _FocusLevelCard extends StatelessWidget {
                 ),
                 child: Center(
                   child: Text(
-                    '$level',
+                    '${focusLevel.levelNumber}',
                     style: Theme.of(context).textTheme.headlineMedium,
                   ),
                 ),
@@ -103,7 +122,10 @@ class _FocusLevelCard extends StatelessWidget {
                     Text(
                       description,
                       style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                            color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.7),
+                            color: Theme.of(context)
+                                .colorScheme
+                                .onSurface
+                                .withValues(alpha: 0.7),
                           ),
                     ),
                   ],

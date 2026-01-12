@@ -235,6 +235,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Paused'**
   String get sessionPaused;
+
+  /// Message shown when user taps a locked level
+  ///
+  /// In en, this message translates to:
+  /// **'Complete the previous level to unlock'**
+  String get levelLockedMessage;
 }
 
 class _AppLocalizationsDelegate
