@@ -54,7 +54,7 @@ Key deliverables:
 **Goal**: Datenstrukturen und Progressionslogik für Focus-Level, Theorie-Module und Sessions
 **Depends on**: Phase 1
 **Research**: Unlikely (internal data modeling)
-**Plans**: TBD
+**Plans**: 2
 
 Key deliverables:
 - Focus-Level Datenmodell (Focus 3, 10, 12)
@@ -123,7 +123,7 @@ Key deliverables:
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete | 2026-01-12 |
 | 2. Audio Engine | 2/2 | Complete | 2026-01-12 |
-| 3. Content Architecture | 0/TBD | Not started | - |
+| 3. Content Architecture | 1/2 | In progress | - |
 | 4. Focus 3 Content | 0/TBD | Not started | - |
 | 5. Focus 10 Content | 0/TBD | Not started | - |
 | 6. Focus 12 Content | 0/TBD | Not started | - |
