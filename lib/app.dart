@@ -1,0 +1,15 @@
+import 'package:flutter/material.dart';
+import 'features/home/presentation/screens/home_screen.dart';
+
+class GatewayExperienceApp extends StatelessWidget {
+  const GatewayExperienceApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Gateway Experience',
+      debugShowCheckedModeBanner: false,
+      home: const HomeScreen(),
+    );
+  }
+}
