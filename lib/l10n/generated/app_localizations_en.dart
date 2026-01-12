@@ -179,4 +179,76 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get theoryFocus12EnergyBarContent =>
       'The Energy Bar Tool is a visualization technique for directing focused intention and energy toward specific goals or areas of your life.';
+
+  @override
+  String get sessionsTitle => 'Sessions';
+
+  @override
+  String sessionDuration(String minutes) {
+    return '$minutes min';
+  }
+
+  @override
+  String get sessionComplete => 'Session Complete';
+
+  @override
+  String get sessionCompleteMessage =>
+      'You have completed this session. Take a moment to reflect on your experience.';
+
+  @override
+  String get repeatSession => 'Repeat';
+
+  @override
+  String get stopSession => 'Stop Session';
+
+  @override
+  String get stopSessionConfirm => 'Are you sure you want to stop the session?';
+
+  @override
+  String get continueSession => 'Continue';
+
+  @override
+  String get returnToSessions => 'Return to Sessions';
+
+  @override
+  String get sessionFocus3IntroTitle => 'Focus 3 Introduction';
+
+  @override
+  String get sessionFocus3IntroInstruction =>
+      'Welcome to your first Gateway Experience session. Find a comfortable position, put on your headphones, and close your eyes.\n\nAs the binaural beats begin, allow yourself to relax. Focus on your breathing - slow, deep breaths. With each exhale, release any tension in your body.\n\nLet the audio guide your mind into a relaxed alpha state. Don\'t try too hard - simply allow the experience to unfold naturally.\n\nWhen thoughts arise, acknowledge them gently, then return your focus to the sound and your breathing.';
+
+  @override
+  String get sessionFocus3PracticeTitle => 'Focus 3 Practice';
+
+  @override
+  String get sessionFocus3PracticeInstruction =>
+      'This practice session builds on your introduction to Focus 3.\n\nBegin with Resonant Tuning: take deep breaths and hum on the exhale, feeling the vibration throughout your body.\n\nNext, visualize your Energy Conversion Box. Place any worries or distractions inside and close the lid.\n\nRecite the Gateway Affirmation, either aloud or in your mind.\n\nNow relax into the binaural beats, maintaining a state of relaxed awareness. You are in Focus 3 - relaxed yet alert, open to inner exploration.';
+
+  @override
+  String get sessionFocus10IntroTitle => 'Focus 10 Introduction';
+
+  @override
+  String get sessionFocus10IntroInstruction =>
+      'Focus 10 is the state of \'mind awake, body asleep\'. Allow the theta frequencies to guide you deeper.';
+
+  @override
+  String get sessionFocus10DeepTitle => 'Focus 10 Deep Session';
+
+  @override
+  String get sessionFocus10DeepInstruction =>
+      'This extended session allows you to explore the Focus 10 state more deeply.';
+
+  @override
+  String get sessionFocus12IntroTitle => 'Focus 12 Introduction';
+
+  @override
+  String get sessionFocus12IntroInstruction =>
+      'Focus 12 expands your awareness beyond the physical. The gamma frequencies will assist your consciousness in expanding.';
+
+  @override
+  String get sessionFocus12ExplorationTitle => 'Focus 12 Exploration';
+
+  @override
+  String get sessionFocus12ExplorationInstruction =>
+      'In this session, you will explore the expanded awareness of Focus 12.';
 }

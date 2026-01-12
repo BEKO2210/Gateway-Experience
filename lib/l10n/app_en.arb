@@ -98,5 +98,40 @@
   "theoryFocus12ColorBreathingContent": "Color breathing is an energy work technique where you visualize breathing in specific colors, each associated with different qualities and healing properties.",
 
   "theoryFocus12EnergyBarTitle": "Energy Bar Tool",
-  "theoryFocus12EnergyBarContent": "The Energy Bar Tool is a visualization technique for directing focused intention and energy toward specific goals or areas of your life."
+  "theoryFocus12EnergyBarContent": "The Energy Bar Tool is a visualization technique for directing focused intention and energy toward specific goals or areas of your life.",
+
+  "sessionsTitle": "Sessions",
+  "sessionDuration": "{minutes} min",
+  "@sessionDuration": {
+    "placeholders": {
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "sessionComplete": "Session Complete",
+  "sessionCompleteMessage": "You have completed this session. Take a moment to reflect on your experience.",
+  "repeatSession": "Repeat",
+  "stopSession": "Stop Session",
+  "stopSessionConfirm": "Are you sure you want to stop the session?",
+  "continueSession": "Continue",
+  "returnToSessions": "Return to Sessions",
+
+  "sessionFocus3IntroTitle": "Focus 3 Introduction",
+  "sessionFocus3IntroInstruction": "Welcome to your first Gateway Experience session. Find a comfortable position, put on your headphones, and close your eyes.\n\nAs the binaural beats begin, allow yourself to relax. Focus on your breathing - slow, deep breaths. With each exhale, release any tension in your body.\n\nLet the audio guide your mind into a relaxed alpha state. Don't try too hard - simply allow the experience to unfold naturally.\n\nWhen thoughts arise, acknowledge them gently, then return your focus to the sound and your breathing.",
+
+  "sessionFocus3PracticeTitle": "Focus 3 Practice",
+  "sessionFocus3PracticeInstruction": "This practice session builds on your introduction to Focus 3.\n\nBegin with Resonant Tuning: take deep breaths and hum on the exhale, feeling the vibration throughout your body.\n\nNext, visualize your Energy Conversion Box. Place any worries or distractions inside and close the lid.\n\nRecite the Gateway Affirmation, either aloud or in your mind.\n\nNow relax into the binaural beats, maintaining a state of relaxed awareness. You are in Focus 3 - relaxed yet alert, open to inner exploration.",
+
+  "sessionFocus10IntroTitle": "Focus 10 Introduction",
+  "sessionFocus10IntroInstruction": "Focus 10 is the state of 'mind awake, body asleep'. Allow the theta frequencies to guide you deeper.",
+
+  "sessionFocus10DeepTitle": "Focus 10 Deep Session",
+  "sessionFocus10DeepInstruction": "This extended session allows you to explore the Focus 10 state more deeply.",
+
+  "sessionFocus12IntroTitle": "Focus 12 Introduction",
+  "sessionFocus12IntroInstruction": "Focus 12 expands your awareness beyond the physical. The gamma frequencies will assist your consciousness in expanding.",
+
+  "sessionFocus12ExplorationTitle": "Focus 12 Exploration",
+  "sessionFocus12ExplorationInstruction": "In this session, you will explore the expanded awareness of Focus 12."
 }

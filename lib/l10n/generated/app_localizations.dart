@@ -403,6 +403,132 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'The Energy Bar Tool is a visualization technique for directing focused intention and energy toward specific goals or areas of your life.'**
   String get theoryFocus12EnergyBarContent;
+
+  /// No description provided for @sessionsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Sessions'**
+  String get sessionsTitle;
+
+  /// No description provided for @sessionDuration.
+  ///
+  /// In en, this message translates to:
+  /// **'{minutes} min'**
+  String sessionDuration(String minutes);
+
+  /// No description provided for @sessionComplete.
+  ///
+  /// In en, this message translates to:
+  /// **'Session Complete'**
+  String get sessionComplete;
+
+  /// No description provided for @sessionCompleteMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'You have completed this session. Take a moment to reflect on your experience.'**
+  String get sessionCompleteMessage;
+
+  /// No description provided for @repeatSession.
+  ///
+  /// In en, this message translates to:
+  /// **'Repeat'**
+  String get repeatSession;
+
+  /// No description provided for @stopSession.
+  ///
+  /// In en, this message translates to:
+  /// **'Stop Session'**
+  String get stopSession;
+
+  /// No description provided for @stopSessionConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure you want to stop the session?'**
+  String get stopSessionConfirm;
+
+  /// No description provided for @continueSession.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get continueSession;
+
+  /// No description provided for @returnToSessions.
+  ///
+  /// In en, this message translates to:
+  /// **'Return to Sessions'**
+  String get returnToSessions;
+
+  /// No description provided for @sessionFocus3IntroTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Focus 3 Introduction'**
+  String get sessionFocus3IntroTitle;
+
+  /// No description provided for @sessionFocus3IntroInstruction.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome to your first Gateway Experience session. Find a comfortable position, put on your headphones, and close your eyes.\n\nAs the binaural beats begin, allow yourself to relax. Focus on your breathing - slow, deep breaths. With each exhale, release any tension in your body.\n\nLet the audio guide your mind into a relaxed alpha state. Don\'t try too hard - simply allow the experience to unfold naturally.\n\nWhen thoughts arise, acknowledge them gently, then return your focus to the sound and your breathing.'**
+  String get sessionFocus3IntroInstruction;
+
+  /// No description provided for @sessionFocus3PracticeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Focus 3 Practice'**
+  String get sessionFocus3PracticeTitle;
+
+  /// No description provided for @sessionFocus3PracticeInstruction.
+  ///
+  /// In en, this message translates to:
+  /// **'This practice session builds on your introduction to Focus 3.\n\nBegin with Resonant Tuning: take deep breaths and hum on the exhale, feeling the vibration throughout your body.\n\nNext, visualize your Energy Conversion Box. Place any worries or distractions inside and close the lid.\n\nRecite the Gateway Affirmation, either aloud or in your mind.\n\nNow relax into the binaural beats, maintaining a state of relaxed awareness. You are in Focus 3 - relaxed yet alert, open to inner exploration.'**
+  String get sessionFocus3PracticeInstruction;
+
+  /// No description provided for @sessionFocus10IntroTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Focus 10 Introduction'**
+  String get sessionFocus10IntroTitle;
+
+  /// No description provided for @sessionFocus10IntroInstruction.
+  ///
+  /// In en, this message translates to:
+  /// **'Focus 10 is the state of \'mind awake, body asleep\'. Allow the theta frequencies to guide you deeper.'**
+  String get sessionFocus10IntroInstruction;
+
+  /// No description provided for @sessionFocus10DeepTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Focus 10 Deep Session'**
+  String get sessionFocus10DeepTitle;
+
+  /// No description provided for @sessionFocus10DeepInstruction.
+  ///
+  /// In en, this message translates to:
+  /// **'This extended session allows you to explore the Focus 10 state more deeply.'**
+  String get sessionFocus10DeepInstruction;
+
+  /// No description provided for @sessionFocus12IntroTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Focus 12 Introduction'**
+  String get sessionFocus12IntroTitle;
+
+  /// No description provided for @sessionFocus12IntroInstruction.
+  ///
+  /// In en, this message translates to:
+  /// **'Focus 12 expands your awareness beyond the physical. The gamma frequencies will assist your consciousness in expanding.'**
+  String get sessionFocus12IntroInstruction;
+
+  /// No description provided for @sessionFocus12ExplorationTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Focus 12 Exploration'**
+  String get sessionFocus12ExplorationTitle;
+
+  /// No description provided for @sessionFocus12ExplorationInstruction.
+  ///
+  /// In en, this message translates to:
+  /// **'In this session, you will explore the expanded awareness of Focus 12.'**
+  String get sessionFocus12ExplorationInstruction;
 }
 
 class _AppLocalizationsDelegate

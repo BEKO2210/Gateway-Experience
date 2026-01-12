@@ -84,5 +84,40 @@
   "theoryFocus12ColorBreathingContent": "Farbatmung ist eine Energiearbeitstechnik, bei der du visualisierst, bestimmte Farben einzuatmen, die jeweils mit verschiedenen Qualitäten und Heilungseigenschaften verbunden sind.",
 
   "theoryFocus12EnergyBarTitle": "Energie-Stab-Werkzeug",
-  "theoryFocus12EnergyBarContent": "Das Energie-Stab-Werkzeug ist eine Visualisierungstechnik zur Lenkung fokussierter Intention und Energie auf bestimmte Ziele oder Bereiche deines Lebens."
+  "theoryFocus12EnergyBarContent": "Das Energie-Stab-Werkzeug ist eine Visualisierungstechnik zur Lenkung fokussierter Intention und Energie auf bestimmte Ziele oder Bereiche deines Lebens.",
+
+  "sessionsTitle": "Sessions",
+  "sessionDuration": "{minutes} Min",
+  "@sessionDuration": {
+    "placeholders": {
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "sessionComplete": "Session abgeschlossen",
+  "sessionCompleteMessage": "Du hast diese Session abgeschlossen. Nimm dir einen Moment, um deine Erfahrung zu reflektieren.",
+  "repeatSession": "Wiederholen",
+  "stopSession": "Session beenden",
+  "stopSessionConfirm": "Bist du sicher, dass du die Session beenden möchtest?",
+  "continueSession": "Fortfahren",
+  "returnToSessions": "Zurück zu Sessions",
+
+  "sessionFocus3IntroTitle": "Focus 3 Einführung",
+  "sessionFocus3IntroInstruction": "Willkommen bei deiner ersten Gateway Experience Session. Finde eine bequeme Position, setze deine Kopfhörer auf und schließe die Augen.\n\nWährend die binauralen Beats beginnen, erlaube dir zu entspannen. Konzentriere dich auf deine Atmung - langsame, tiefe Atemzüge. Mit jedem Ausatmen löse jede Spannung in deinem Körper.\n\nLass das Audio deinen Geist in einen entspannten Alpha-Zustand führen. Versuche nicht zu sehr - lass die Erfahrung einfach natürlich entfalten.\n\nWenn Gedanken aufkommen, nimm sie sanft wahr und kehre dann zum Klang und deiner Atmung zurück.",
+
+  "sessionFocus3PracticeTitle": "Focus 3 Übung",
+  "sessionFocus3PracticeInstruction": "Diese Übungssession baut auf deiner Einführung in Focus 3 auf.\n\nBeginne mit Resonantem Stimmen: Atme tief ein und summe beim Ausatmen, spüre die Vibration in deinem ganzen Körper.\n\nVisualisiere als nächstes deine Energie-Umwandlungsbox. Lege alle Sorgen oder Ablenkungen hinein und schließe den Deckel.\n\nRezitiere die Gateway-Affirmation, entweder laut oder in Gedanken.\n\nEntspanne dich nun in die binauralen Beats und halte einen Zustand entspannter Wachheit aufrecht. Du bist in Focus 3 - entspannt aber wach, offen für innere Erforschung.",
+
+  "sessionFocus10IntroTitle": "Focus 10 Einführung",
+  "sessionFocus10IntroInstruction": "Focus 10 ist der Zustand von 'Geist wach, Körper schläft'. Lass die Theta-Frequenzen dich tiefer führen.",
+
+  "sessionFocus10DeepTitle": "Focus 10 Tiefensession",
+  "sessionFocus10DeepInstruction": "Diese erweiterte Session ermöglicht es dir, den Focus-10-Zustand tiefer zu erkunden.",
+
+  "sessionFocus12IntroTitle": "Focus 12 Einführung",
+  "sessionFocus12IntroInstruction": "Focus 12 erweitert dein Bewusstsein über das Physische hinaus. Die Gamma-Frequenzen werden deinem Bewusstsein helfen, sich auszudehnen.",
+
+  "sessionFocus12ExplorationTitle": "Focus 12 Erkundung",
+  "sessionFocus12ExplorationInstruction": "In dieser Session wirst du das erweiterte Bewusstsein von Focus 12 erkunden."
 }

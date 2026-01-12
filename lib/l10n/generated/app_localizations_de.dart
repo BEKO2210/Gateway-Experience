@@ -179,4 +179,77 @@ class AppLocalizationsDe extends AppLocalizations {
   @override
   String get theoryFocus12EnergyBarContent =>
       'Das Energie-Stab-Werkzeug ist eine Visualisierungstechnik zur Lenkung fokussierter Intention und Energie auf bestimmte Ziele oder Bereiche deines Lebens.';
+
+  @override
+  String get sessionsTitle => 'Sessions';
+
+  @override
+  String sessionDuration(String minutes) {
+    return '$minutes Min';
+  }
+
+  @override
+  String get sessionComplete => 'Session abgeschlossen';
+
+  @override
+  String get sessionCompleteMessage =>
+      'Du hast diese Session abgeschlossen. Nimm dir einen Moment, um deine Erfahrung zu reflektieren.';
+
+  @override
+  String get repeatSession => 'Wiederholen';
+
+  @override
+  String get stopSession => 'Session beenden';
+
+  @override
+  String get stopSessionConfirm =>
+      'Bist du sicher, dass du die Session beenden möchtest?';
+
+  @override
+  String get continueSession => 'Fortfahren';
+
+  @override
+  String get returnToSessions => 'Zurück zu Sessions';
+
+  @override
+  String get sessionFocus3IntroTitle => 'Focus 3 Einführung';
+
+  @override
+  String get sessionFocus3IntroInstruction =>
+      'Willkommen bei deiner ersten Gateway Experience Session. Finde eine bequeme Position, setze deine Kopfhörer auf und schließe die Augen.\n\nWährend die binauralen Beats beginnen, erlaube dir zu entspannen. Konzentriere dich auf deine Atmung - langsame, tiefe Atemzüge. Mit jedem Ausatmen löse jede Spannung in deinem Körper.\n\nLass das Audio deinen Geist in einen entspannten Alpha-Zustand führen. Versuche nicht zu sehr - lass die Erfahrung einfach natürlich entfalten.\n\nWenn Gedanken aufkommen, nimm sie sanft wahr und kehre dann zum Klang und deiner Atmung zurück.';
+
+  @override
+  String get sessionFocus3PracticeTitle => 'Focus 3 Übung';
+
+  @override
+  String get sessionFocus3PracticeInstruction =>
+      'Diese Übungssession baut auf deiner Einführung in Focus 3 auf.\n\nBeginne mit Resonantem Stimmen: Atme tief ein und summe beim Ausatmen, spüre die Vibration in deinem ganzen Körper.\n\nVisualisiere als nächstes deine Energie-Umwandlungsbox. Lege alle Sorgen oder Ablenkungen hinein und schließe den Deckel.\n\nRezitiere die Gateway-Affirmation, entweder laut oder in Gedanken.\n\nEntspanne dich nun in die binauralen Beats und halte einen Zustand entspannter Wachheit aufrecht. Du bist in Focus 3 - entspannt aber wach, offen für innere Erforschung.';
+
+  @override
+  String get sessionFocus10IntroTitle => 'Focus 10 Einführung';
+
+  @override
+  String get sessionFocus10IntroInstruction =>
+      'Focus 10 ist der Zustand von \'Geist wach, Körper schläft\'. Lass die Theta-Frequenzen dich tiefer führen.';
+
+  @override
+  String get sessionFocus10DeepTitle => 'Focus 10 Tiefensession';
+
+  @override
+  String get sessionFocus10DeepInstruction =>
+      'Diese erweiterte Session ermöglicht es dir, den Focus-10-Zustand tiefer zu erkunden.';
+
+  @override
+  String get sessionFocus12IntroTitle => 'Focus 12 Einführung';
+
+  @override
+  String get sessionFocus12IntroInstruction =>
+      'Focus 12 erweitert dein Bewusstsein über das Physische hinaus. Die Gamma-Frequenzen werden deinem Bewusstsein helfen, sich auszudehnen.';
+
+  @override
+  String get sessionFocus12ExplorationTitle => 'Focus 12 Erkundung';
+
+  @override
+  String get sessionFocus12ExplorationInstruction =>
+      'In dieser Session wirst du das erweiterte Bewusstsein von Focus 12 erkunden.';
 }
