@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import '../../../../l10n/generated/app_localizations.dart';
 
 /// Home screen - main entry point of the Gateway Experience app.
 /// Displays welcome message and navigation to Focus Level selection.
@@ -8,6 +9,8 @@ class HomeScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+
     return Scaffold(
       body: SafeArea(
         child: Padding(
@@ -18,13 +21,13 @@ class HomeScreen extends StatelessWidget {
             children: [
               const Spacer(),
               Text(
-                'Gateway Experience',
+                l10n.appTitle,
                 style: Theme.of(context).textTheme.headlineLarge,
                 textAlign: TextAlign.center,
               ),
               const SizedBox(height: 16),
               Text(
-                'Begin Your Journey',
+                l10n.homeWelcome,
                 style: Theme.of(context).textTheme.titleMedium?.copyWith(
                       color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.7),
                     ),
@@ -33,9 +36,9 @@ class HomeScreen extends StatelessWidget {
               const Spacer(),
               ElevatedButton(
                 onPressed: () => context.go('/focus-levels'),
-                child: const Padding(
-                  padding: EdgeInsets.symmetric(vertical: 4),
-                  child: Text('Start Training'),
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(vertical: 4),
+                  child: Text(l10n.homeStartButton),
                 ),
               ),
               const SizedBox(height: 48),

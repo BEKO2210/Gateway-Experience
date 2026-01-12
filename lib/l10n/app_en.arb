@@ -1,0 +1,37 @@
+{
+  "@@locale": "en",
+  "appTitle": "Gateway Experience",
+  "homeWelcome": "Begin Your Journey",
+  "homeStartButton": "Start Training",
+  "focusLevelTitle": "Focus Levels",
+  "focusLevel3": "Focus 3",
+  "focusLevel3Desc": "Introduction to Hemi-Sync",
+  "focusLevel10": "Focus 10",
+  "focusLevel10Desc": "Mind awake, body asleep",
+  "focusLevel12": "Focus 12",
+  "focusLevel12Desc": "Expanded awareness",
+  "theoryTitle": "Theory",
+  "theoryFor": "Theory for Focus {levelId}",
+  "@theoryFor": {
+    "placeholders": {
+      "levelId": {
+        "type": "String"
+      }
+    }
+  },
+  "sessionTitle": "Session",
+  "sessionFor": "Session {sessionId}",
+  "@sessionFor": {
+    "placeholders": {
+      "sessionId": {
+        "type": "String"
+      }
+    }
+  },
+  "locked": "Locked",
+  "unlocked": "Unlocked",
+  "back": "Back",
+  "startSession": "Start Session",
+  "placeholderTheory": "Placeholder for theory content",
+  "placeholderSession": "Placeholder for session content"
+}

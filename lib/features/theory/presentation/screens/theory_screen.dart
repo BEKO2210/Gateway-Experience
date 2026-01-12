@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import '../../../../l10n/generated/app_localizations.dart';
 
 /// Screen for displaying theory content for a specific Focus level.
 /// Accepts levelId parameter and provides navigation to session.
@@ -13,9 +14,11 @@ class TheoryScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Theory'),
+        title: Text(l10n.theoryTitle),
         leading: IconButton(
           icon: const Icon(Icons.arrow_back),
           onPressed: () => context.go('/focus-levels'),
@@ -38,13 +41,13 @@ class TheoryScreen extends StatelessWidget {
                     ),
                     const SizedBox(height: 24),
                     Text(
-                      'Theory for Focus $levelId',
+                      l10n.theoryFor(levelId),
                       style: Theme.of(context).textTheme.headlineMedium,
                       textAlign: TextAlign.center,
                     ),
                     const SizedBox(height: 16),
                     Text(
-                      'Placeholder for theory content',
+                      l10n.placeholderTheory,
                       style: Theme.of(context).textTheme.bodyLarge?.copyWith(
                             color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.7),
                           ),
@@ -56,7 +59,7 @@ class TheoryScreen extends StatelessWidget {
             ),
             ElevatedButton(
               onPressed: () => context.go('/session/$levelId'),
-              child: const Text('Start Session'),
+              child: Text(l10n.startSession),
             ),
           ],
         ),

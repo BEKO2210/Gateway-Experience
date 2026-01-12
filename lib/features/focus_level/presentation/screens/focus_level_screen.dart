@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import '../../../../l10n/generated/app_localizations.dart';
 
 /// Screen for selecting Focus levels (3, 10, 12).
 /// Displays cards for each level with navigation to theory.
@@ -8,9 +9,11 @@ class FocusLevelScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Focus Levels'),
+        title: Text(l10n.focusLevelTitle),
         leading: IconButton(
           icon: const Icon(Icons.arrow_back),
           onPressed: () => context.go('/'),
@@ -21,24 +24,24 @@ class FocusLevelScreen extends StatelessWidget {
         children: [
           _FocusLevelCard(
             level: 3,
-            title: 'Focus 3',
-            description: 'Introduction to Hemi-Sync',
+            title: l10n.focusLevel3,
+            description: l10n.focusLevel3Desc,
             isUnlocked: true,
             onTap: () => context.go('/theory/3'),
           ),
           const SizedBox(height: 16),
           _FocusLevelCard(
             level: 10,
-            title: 'Focus 10',
-            description: 'Mind awake, body asleep',
+            title: l10n.focusLevel10,
+            description: l10n.focusLevel10Desc,
             isUnlocked: false,
             onTap: () => context.go('/theory/10'),
           ),
           const SizedBox(height: 16),
           _FocusLevelCard(
             level: 12,
-            title: 'Focus 12',
-            description: 'Expanded awareness',
+            title: l10n.focusLevel12,
+            description: l10n.focusLevel12Desc,
             isUnlocked: false,
             onTap: () => context.go('/theory/12'),
           ),

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import '../../../../l10n/generated/app_localizations.dart';
 
 /// Screen for an audio meditation session.
 /// Accepts sessionId parameter for identifying the session.
@@ -13,9 +14,11 @@ class SessionScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Session'),
+        title: Text(l10n.sessionTitle),
         leading: IconButton(
           icon: const Icon(Icons.arrow_back),
           onPressed: () => context.go('/theory/$sessionId'),
@@ -38,13 +41,13 @@ class SessionScreen extends StatelessWidget {
                     ),
                     const SizedBox(height: 24),
                     Text(
-                      'Session $sessionId',
+                      l10n.sessionFor(sessionId),
                       style: Theme.of(context).textTheme.headlineMedium,
                       textAlign: TextAlign.center,
                     ),
                     const SizedBox(height: 16),
                     Text(
-                      'Placeholder for session content',
+                      l10n.placeholderSession,
                       style: Theme.of(context).textTheme.bodyLarge?.copyWith(
                             color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.7),
                           ),
@@ -56,7 +59,7 @@ class SessionScreen extends StatelessWidget {
             ),
             OutlinedButton(
               onPressed: () => context.go('/'),
-              child: const Text('Back'),
+              child: Text(l10n.back),
             ),
           ],
         ),

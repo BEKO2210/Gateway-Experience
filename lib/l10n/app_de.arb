@@ -1,0 +1,23 @@
+{
+  "@@locale": "de",
+  "appTitle": "Gateway Experience",
+  "homeWelcome": "Beginne deine Reise",
+  "homeStartButton": "Training starten",
+  "focusLevelTitle": "Focus-Level",
+  "focusLevel3": "Focus 3",
+  "focusLevel3Desc": "Einführung in Hemi-Sync",
+  "focusLevel10": "Focus 10",
+  "focusLevel10Desc": "Geist wach, Körper schläft",
+  "focusLevel12": "Focus 12",
+  "focusLevel12Desc": "Erweiterte Wahrnehmung",
+  "theoryTitle": "Theorie",
+  "theoryFor": "Theorie für Focus {levelId}",
+  "sessionTitle": "Session",
+  "sessionFor": "Session {sessionId}",
+  "locked": "Gesperrt",
+  "unlocked": "Freigeschaltet",
+  "back": "Zurück",
+  "startSession": "Session starten",
+  "placeholderTheory": "Platzhalter für Theorieinhalte",
+  "placeholderSession": "Platzhalter für Sessioninhalte"
+}
