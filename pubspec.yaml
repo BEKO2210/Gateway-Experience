@@ -48,6 +48,9 @@ dependencies:
   audio_service: ^0.18.12
   headphones_detection: ^1.1.2
 
+  # Local persistence
+  shared_preferences: ^2.2.2
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
