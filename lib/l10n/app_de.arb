@@ -19,5 +19,17 @@
   "back": "Zurück",
   "startSession": "Session starten",
   "placeholderTheory": "Platzhalter für Theorieinhalte",
-  "placeholderSession": "Platzhalter für Sessioninhalte"
+  "placeholderSession": "Platzhalter für Sessioninhalte",
+  "headphonesRequired": "Kopfhörer erforderlich für binaurale Beats",
+  "@headphonesRequired": {
+    "description": "Warning message when headphones are not connected"
+  },
+  "sessionPlaying": "Wiedergabe",
+  "@sessionPlaying": {
+    "description": "Status when session is playing"
+  },
+  "sessionPaused": "Pausiert",
+  "@sessionPaused": {
+    "description": "Status when session is paused"
+  }
 }

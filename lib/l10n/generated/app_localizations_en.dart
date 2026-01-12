@@ -71,4 +71,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get placeholderSession => 'Placeholder for session content';
+
+  @override
+  String get headphonesRequired =>
+      'Headphones required for binaural beats to work';
+
+  @override
+  String get sessionPlaying => 'Playing';
+
+  @override
+  String get sessionPaused => 'Paused';
 }

@@ -71,4 +71,13 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get placeholderSession => 'Platzhalter für Sessioninhalte';
+
+  @override
+  String get headphonesRequired => 'Kopfhörer erforderlich für binaurale Beats';
+
+  @override
+  String get sessionPlaying => 'Wiedergabe';
+
+  @override
+  String get sessionPaused => 'Pausiert';
 }

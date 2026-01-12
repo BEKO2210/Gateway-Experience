@@ -33,5 +33,17 @@
   "back": "Back",
   "startSession": "Start Session",
   "placeholderTheory": "Placeholder for theory content",
-  "placeholderSession": "Placeholder for session content"
+  "placeholderSession": "Placeholder for session content",
+  "headphonesRequired": "Headphones required for binaural beats to work",
+  "@headphonesRequired": {
+    "description": "Warning message when headphones are not connected"
+  },
+  "sessionPlaying": "Playing",
+  "@sessionPlaying": {
+    "description": "Status when session is playing"
+  },
+  "sessionPaused": "Paused",
+  "@sessionPaused": {
+    "description": "Status when session is paused"
+  }
 }

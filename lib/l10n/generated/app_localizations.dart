@@ -217,6 +217,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Placeholder for session content'**
   String get placeholderSession;
+
+  /// Warning message when headphones are not connected
+  ///
+  /// In en, this message translates to:
+  /// **'Headphones required for binaural beats to work'**
+  String get headphonesRequired;
+
+  /// Status when session is playing
+  ///
+  /// In en, this message translates to:
+  /// **'Playing'**
+  String get sessionPlaying;
+
+  /// Status when session is paused
+  ///
+  /// In en, this message translates to:
+  /// **'Paused'**
+  String get sessionPaused;
 }
 
 class _AppLocalizationsDelegate
