@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'core/theme/app_theme.dart';
 import 'features/home/presentation/screens/home_screen.dart';
 
 class GatewayExperienceApp extends StatelessWidget {
@@ -9,6 +10,7 @@ class GatewayExperienceApp extends StatelessWidget {
     return MaterialApp(
       title: 'Gateway Experience',
       debugShowCheckedModeBanner: false,
+      theme: AppTheme.darkTheme,
       home: const HomeScreen(),
     );
   }
