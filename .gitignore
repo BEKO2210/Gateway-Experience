@@ -49,3 +49,16 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Keystore and secrets
+android/keystore/
+*.jks
+*.keystore
+key.properties
+
+# Environment files
+.env
+.env.*
+
+# Planning files (local only)
+.planning/
